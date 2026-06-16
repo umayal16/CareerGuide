@@ -1,0 +1,26 @@
+[
+  {
+    "name": "Aarav Mehta",
+    "degree": "B.Tech Computer Science",
+    "year_of_study": "3rd Year",
+    "current_skills": ["Python", "SQL", "Statistics", "Git"],
+    "interests": ["Healthcare AI", "Data Visualization", "Predictive Modeling"],
+    "target_career_role": "Data Scientist"
+  },
+  {
+    "name": "Maya Iyer",
+    "degree": "B.E. Information Technology",
+    "year_of_study": "2nd Year",
+    "current_skills": ["JavaScript", "React", "Git"],
+    "interests": ["Web Platforms", "Developer Tools", "Cloud"],
+    "target_career_role": "Software Engineer"
+  },
+  {
+    "name": "Sara Khan",
+    "degree": "B.Sc. Computer Science",
+    "year_of_study": "Final Year",
+    "current_skills": ["Linux", "Networking", "Python"],
+    "interests": ["Threat Detection", "Digital Forensics", "SOC Operations"],
+    "target_career_role": "Cybersecurity Analyst"
+  }
+]
